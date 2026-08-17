@@ -1,1 +1,1 @@
-# pharmkinetix-app
+# PharmKinetix-app
